@@ -5,7 +5,7 @@
 git stash
 git stash pop
 
-text
+ 
 
 ## Reset
 - Undo commits (removes from history)
@@ -18,7 +18,7 @@ Flags:
 - Safely undo a commit by creating a new opposite commit
 git revert <commit_id>
 
-text
+ 
 
 Summary:
 - stash: save work temporarily
